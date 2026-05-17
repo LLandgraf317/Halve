@@ -1,0 +1,104 @@
+{
+  "app": {
+    "name": "Halve",
+    "tagline": "Divide gastos, salda rápido"
+  },
+  "auth": {
+    "signIn": "Iniciar sesión",
+    "signUp": "Registrarse",
+    "signOut": "Cerrar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "displayName": "Nombre",
+    "forgotPassword": "¿Olvidaste la contraseña?",
+    "continueWith": "Continuar con {provider}",
+    "noAccount": "¿Aún no tienes cuenta?",
+    "haveAccount": "¿Ya tienes cuenta?"
+  },
+  "dashboard": {
+    "title": "Resumen",
+    "youOwe": "Debes",
+    "youAreOwed": "Te deben",
+    "yourLists": "Tus listas",
+    "newList": "Nueva lista",
+    "viewAnalytics": "Ver análisis",
+    "noListsYet": "Aún no hay listas. Crea una para empezar."
+  },
+  "list": {
+    "members": "Miembros",
+    "addExpense": "Añadir gasto",
+    "addMember": "Añadir miembro",
+    "settings": "Ajustes",
+    "archived": "Archivada",
+    "defaultCurrency": "Moneda por defecto",
+    "noExpenses": "Aún no hay gastos."
+  },
+  "expense": {
+    "description": "Descripción",
+    "amount": "Importe",
+    "currency": "Moneda",
+    "paidBy": "Pagado por",
+    "category": "Categoría",
+    "occurredAt": "Fecha",
+    "splitWith": "Dividir con",
+    "splitEqually": "División equitativa",
+    "splitCustom": "División personalizada",
+    "convert": "Convertir moneda",
+    "convertedFrom": "Convertido desde {amount} {currency}",
+    "rateLabel": "Tasa",
+    "customRate": "Tasa personalizada"
+  },
+  "analytics": {
+    "title": "Análisis",
+    "byCategory": "Gasto por categoría",
+    "byMonth": "Gasto por mes",
+    "yourShare": "Tu parte",
+    "total": "Total"
+  },
+  "friends": {
+    "title": "Amigos",
+    "add": "Añadir amigo",
+    "pending": "Pendiente",
+    "accept": "Aceptar",
+    "decline": "Rechazar",
+    "settle": "Saldar"
+  },
+  "settle": {
+    "title": "Saldar",
+    "choosePaymentMethod": "Elegir método de pago",
+    "openInApp": "Abrir en {app}",
+    "markSettled": "Marcar como saldado",
+    "amount": "Importe",
+    "to": "A"
+  },
+  "paymentMethods": {
+    "title": "Métodos de pago",
+    "add": "Añadir método",
+    "bank": "Cuenta bancaria",
+    "paypal": "PayPal",
+    "toss": "Toss",
+    "kakaopay": "KakaoPay",
+    "displayName": "Etiqueta",
+    "accountIdentifier": "Cuenta / Correo / Teléfono",
+    "bankCode": "Código bancario",
+    "default": "Por defecto"
+  },
+  "tier": {
+    "free": "Gratis",
+    "pro": "Pro",
+    "upgrade": "Actualizar a Pro",
+    "freeLimit": "El plan gratuito admite KRW y EUR, hasta 2 miembros por lista.",
+    "proPerks": "Pro desbloquea todas las monedas y miembros ilimitados."
+  },
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "loading": "Cargando…",
+    "error": "Algo salió mal.",
+    "retry": "Reintentar",
+    "back": "Atrás",
+    "confirm": "Confirmar"
+  }
+}

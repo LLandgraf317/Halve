@@ -1,0 +1,104 @@
+{
+  "app": {
+    "name": "Halve",
+    "tagline": "비용을 나누고, 빠르게 정산하세요"
+  },
+  "auth": {
+    "signIn": "로그인",
+    "signUp": "회원가입",
+    "signOut": "로그아웃",
+    "email": "이메일",
+    "password": "비밀번호",
+    "displayName": "표시 이름",
+    "forgotPassword": "비밀번호를 잊으셨나요?",
+    "continueWith": "{provider}(으)로 계속",
+    "noAccount": "계정이 없으신가요?",
+    "haveAccount": "이미 계정이 있으신가요?"
+  },
+  "dashboard": {
+    "title": "개요",
+    "youOwe": "내가 갚을 돈",
+    "youAreOwed": "받을 돈",
+    "yourLists": "내 목록",
+    "newList": "새 목록",
+    "viewAnalytics": "분석 보기",
+    "noListsYet": "아직 비용 목록이 없습니다. 새로 만들어 시작하세요."
+  },
+  "list": {
+    "members": "구성원",
+    "addExpense": "비용 추가",
+    "addMember": "구성원 추가",
+    "settings": "설정",
+    "archived": "보관됨",
+    "defaultCurrency": "기본 통화",
+    "noExpenses": "아직 비용이 없습니다."
+  },
+  "expense": {
+    "description": "내용",
+    "amount": "금액",
+    "currency": "통화",
+    "paidBy": "결제자",
+    "category": "카테고리",
+    "occurredAt": "날짜",
+    "splitWith": "나눌 사람",
+    "splitEqually": "균등 분할",
+    "splitCustom": "직접 분할",
+    "convert": "통화 변환",
+    "convertedFrom": "{amount} {currency}에서 변환됨",
+    "rateLabel": "환율",
+    "customRate": "직접 입력"
+  },
+  "analytics": {
+    "title": "분석",
+    "byCategory": "카테고리별 지출",
+    "byMonth": "월별 지출",
+    "yourShare": "내 지분",
+    "total": "총계"
+  },
+  "friends": {
+    "title": "친구",
+    "add": "친구 추가",
+    "pending": "대기 중",
+    "accept": "수락",
+    "decline": "거절",
+    "settle": "정산하기"
+  },
+  "settle": {
+    "title": "정산하기",
+    "choosePaymentMethod": "결제 수단 선택",
+    "openInApp": "{app}(으)로 열기",
+    "markSettled": "정산 완료로 표시",
+    "amount": "금액",
+    "to": "받는 사람"
+  },
+  "paymentMethods": {
+    "title": "결제 수단",
+    "add": "결제 수단 추가",
+    "bank": "은행 계좌",
+    "paypal": "PayPal",
+    "toss": "토스",
+    "kakaopay": "카카오페이",
+    "displayName": "별칭",
+    "accountIdentifier": "계좌 / 이메일 / 전화번호",
+    "bankCode": "은행 코드",
+    "default": "기본"
+  },
+  "tier": {
+    "free": "무료",
+    "pro": "프로",
+    "upgrade": "프로로 업그레이드",
+    "freeLimit": "무료 요금제는 KRW와 EUR, 목록당 최대 2명을 지원합니다.",
+    "proPerks": "프로는 모든 통화와 무제한 구성원을 제공합니다."
+  },
+  "common": {
+    "save": "저장",
+    "cancel": "취소",
+    "delete": "삭제",
+    "edit": "편집",
+    "loading": "불러오는 중…",
+    "error": "문제가 발생했습니다.",
+    "retry": "다시 시도",
+    "back": "뒤로",
+    "confirm": "확인"
+  }
+}

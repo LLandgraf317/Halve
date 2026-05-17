@@ -1,0 +1,104 @@
+{
+  "app": {
+    "name": "Halve",
+    "tagline": "Split expenses, settle fast"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signUp": "Sign up",
+    "signOut": "Sign out",
+    "email": "Email",
+    "password": "Password",
+    "displayName": "Display name",
+    "forgotPassword": "Forgot password?",
+    "continueWith": "Continue with {provider}",
+    "noAccount": "No account yet?",
+    "haveAccount": "Already have an account?"
+  },
+  "dashboard": {
+    "title": "Overview",
+    "youOwe": "You owe",
+    "youAreOwed": "You are owed",
+    "yourLists": "Your lists",
+    "newList": "New list",
+    "viewAnalytics": "View analytics",
+    "noListsYet": "No expense lists yet. Create one to start tracking."
+  },
+  "list": {
+    "members": "Members",
+    "addExpense": "Add expense",
+    "addMember": "Add member",
+    "settings": "Settings",
+    "archived": "Archived",
+    "defaultCurrency": "Default currency",
+    "noExpenses": "No expenses yet."
+  },
+  "expense": {
+    "description": "Description",
+    "amount": "Amount",
+    "currency": "Currency",
+    "paidBy": "Paid by",
+    "category": "Category",
+    "occurredAt": "Date",
+    "splitWith": "Split with",
+    "splitEqually": "Split equally",
+    "splitCustom": "Custom split",
+    "convert": "Convert currency",
+    "convertedFrom": "Converted from {amount} {currency}",
+    "rateLabel": "Rate",
+    "customRate": "Custom rate"
+  },
+  "analytics": {
+    "title": "Analytics",
+    "byCategory": "Spending by category",
+    "byMonth": "Spending by month",
+    "yourShare": "Your share",
+    "total": "Total"
+  },
+  "friends": {
+    "title": "Friends",
+    "add": "Add friend",
+    "pending": "Pending",
+    "accept": "Accept",
+    "decline": "Decline",
+    "settle": "Settle up"
+  },
+  "settle": {
+    "title": "Settle up",
+    "choosePaymentMethod": "Choose payment method",
+    "openInApp": "Open in {app}",
+    "markSettled": "Mark as settled",
+    "amount": "Amount",
+    "to": "To"
+  },
+  "paymentMethods": {
+    "title": "Payment methods",
+    "add": "Add payment method",
+    "bank": "Bank account",
+    "paypal": "PayPal",
+    "toss": "Toss",
+    "kakaopay": "KakaoPay",
+    "displayName": "Label",
+    "accountIdentifier": "Account / Email / Phone",
+    "bankCode": "Bank code",
+    "default": "Default"
+  },
+  "tier": {
+    "free": "Free",
+    "pro": "Pro",
+    "upgrade": "Upgrade to Pro",
+    "freeLimit": "Free plan supports KRW and EUR, up to 2 members per list.",
+    "proPerks": "Pro unlocks all currencies and unlimited members."
+  },
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "loading": "Loading…",
+    "error": "Something went wrong.",
+    "retry": "Retry",
+    "back": "Back",
+    "confirm": "Confirm"
+  }
+}

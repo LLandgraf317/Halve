@@ -1,0 +1,2 @@
+# Offline SQLx data lives in .sqlx/. Run `cargo sqlx prepare` against the local
+# Supabase DB (after migrations) to update query metadata for offline builds.

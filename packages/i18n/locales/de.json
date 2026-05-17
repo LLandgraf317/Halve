@@ -1,0 +1,104 @@
+{
+  "app": {
+    "name": "Halve",
+    "tagline": "Ausgaben teilen, schnell ausgleichen"
+  },
+  "auth": {
+    "signIn": "Anmelden",
+    "signUp": "Registrieren",
+    "signOut": "Abmelden",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "displayName": "Anzeigename",
+    "forgotPassword": "Passwort vergessen?",
+    "continueWith": "Mit {provider} fortfahren",
+    "noAccount": "Noch kein Konto?",
+    "haveAccount": "Schon ein Konto?"
+  },
+  "dashboard": {
+    "title": "Übersicht",
+    "youOwe": "Du schuldest",
+    "youAreOwed": "Dir wird geschuldet",
+    "yourLists": "Deine Listen",
+    "newList": "Neue Liste",
+    "viewAnalytics": "Auswertung",
+    "noListsYet": "Noch keine Listen. Lege eine an, um loszulegen."
+  },
+  "list": {
+    "members": "Mitglieder",
+    "addExpense": "Ausgabe hinzufügen",
+    "addMember": "Mitglied hinzufügen",
+    "settings": "Einstellungen",
+    "archived": "Archiviert",
+    "defaultCurrency": "Standardwährung",
+    "noExpenses": "Noch keine Ausgaben."
+  },
+  "expense": {
+    "description": "Beschreibung",
+    "amount": "Betrag",
+    "currency": "Währung",
+    "paidBy": "Bezahlt von",
+    "category": "Kategorie",
+    "occurredAt": "Datum",
+    "splitWith": "Aufteilen mit",
+    "splitEqually": "Gleich aufteilen",
+    "splitCustom": "Benutzerdefiniert",
+    "convert": "Währung umrechnen",
+    "convertedFrom": "Umgerechnet von {amount} {currency}",
+    "rateLabel": "Kurs",
+    "customRate": "Eigener Kurs"
+  },
+  "analytics": {
+    "title": "Auswertung",
+    "byCategory": "Ausgaben nach Kategorie",
+    "byMonth": "Ausgaben nach Monat",
+    "yourShare": "Dein Anteil",
+    "total": "Gesamt"
+  },
+  "friends": {
+    "title": "Freunde",
+    "add": "Freund hinzufügen",
+    "pending": "Ausstehend",
+    "accept": "Annehmen",
+    "decline": "Ablehnen",
+    "settle": "Ausgleichen"
+  },
+  "settle": {
+    "title": "Ausgleichen",
+    "choosePaymentMethod": "Zahlungsmethode wählen",
+    "openInApp": "In {app} öffnen",
+    "markSettled": "Als beglichen markieren",
+    "amount": "Betrag",
+    "to": "An"
+  },
+  "paymentMethods": {
+    "title": "Zahlungsmethoden",
+    "add": "Methode hinzufügen",
+    "bank": "Bankkonto",
+    "paypal": "PayPal",
+    "toss": "Toss",
+    "kakaopay": "KakaoPay",
+    "displayName": "Bezeichnung",
+    "accountIdentifier": "Konto / E-Mail / Telefon",
+    "bankCode": "Bankleitzahl",
+    "default": "Standard"
+  },
+  "tier": {
+    "free": "Kostenlos",
+    "pro": "Pro",
+    "upgrade": "Auf Pro upgraden",
+    "freeLimit": "Der kostenlose Tarif unterstützt KRW und EUR, max. 2 Mitglieder pro Liste.",
+    "proPerks": "Pro schaltet alle Währungen und unbegrenzte Mitglieder frei."
+  },
+  "common": {
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "loading": "Lädt…",
+    "error": "Etwas ist schiefgelaufen.",
+    "retry": "Erneut versuchen",
+    "back": "Zurück",
+    "confirm": "Bestätigen"
+  }
+}
